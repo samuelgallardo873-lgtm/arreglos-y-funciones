@@ -8,8 +8,8 @@ function analizarCadena(texto) {
     }
 }
 
-let entrada = prompt("Ingrese una frase:");
-let resultado = analizarCadena(entrada);
+const entrada = prompt("Ingrese una frase:");
+const resultado = analizarCadena(entrada);
 
 console.log(resultado);
 alert(resultado);
